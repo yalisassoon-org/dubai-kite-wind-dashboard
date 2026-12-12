@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-12 07:04 GST",
+  "last_updated": "2026-12-12 07:50 GST",
   "latest_obs": {
-    "obs_time_utc": "2026-12-12T03:00:00Z",
-    "fetched_at_utc": "2026-12-12T03:04:10Z",
+    "obs_time_utc": "2026-12-12T03:45:18Z",
+    "fetched_at_utc": "2026-12-12T03:50:04Z",
     "source": "windguru",
     "station": "4065",
-    "wind_avg_kn": "4.3",
-    "wind_gust_kn": "6.7",
-    "wind_dir_deg": "93",
-    "wind_avg_orig": "4.3",
-    "wind_gust_orig": "6.7",
+    "wind_avg_kn": "5.2",
+    "wind_gust_kn": "7.4",
+    "wind_dir_deg": "94",
+    "wind_avg_orig": "5.2",
+    "wind_gust_orig": "7.4",
     "orig_unit": "kn",
     "sensor_height_m": "20",
     "status": "ok",
-    "obs_age_min": "",
-    "temp_c": "16.8",
-    "raw": "{\"backfill\":true,\"avg_minutes\":5,\"rh\":72.1,\"gustiness\":56}"
+    "obs_age_min": "4.77",
+    "temp_c": "17",
+    "raw": "{\"wind_avg\":5.2,\"wind_max\":7.4,\"wind_min\":null,\"wind_direction\":94,\"temperature\":17,\"mslp\":null,\"rh\":72.4,\"datetime\":\"2026-12-12 07:45:18 +04\",\"unixtime\":1797047118}"
   },
   "matched_samples": 504,
   "per_model": {
