@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-12 11:12 GST",
+  "last_updated": "2026-12-12 11:49 GST",
   "latest_obs": {
-    "obs_time_utc": "2026-12-12T07:10:20Z",
-    "fetched_at_utc": "2026-12-12T07:12:13Z",
+    "obs_time_utc": "2026-12-12T07:45:16Z",
+    "fetched_at_utc": "2026-12-12T07:48:57Z",
     "source": "windguru",
     "station": "4065",
-    "wind_avg_kn": "4.3",
-    "wind_gust_kn": "6.5",
-    "wind_dir_deg": "294",
-    "wind_avg_orig": "4.3",
-    "wind_gust_orig": "6.5",
+    "wind_avg_kn": "2.6",
+    "wind_gust_kn": "4.2",
+    "wind_dir_deg": "290",
+    "wind_avg_orig": "2.6",
+    "wind_gust_orig": "4.2",
     "orig_unit": "kn",
     "sensor_height_m": "20",
     "status": "ok",
-    "obs_age_min": "1.89",
-    "temp_c": "23.1",
-    "raw": "{\"wind_avg\":4.3,\"wind_max\":6.5,\"wind_min\":null,\"wind_direction\":294,\"temperature\":23.1,\"mslp\":null,\"rh\":54.5,\"datetime\":\"2026-12-12 11:10:20 +04\",\"unixtime\":1797059420}"
+    "obs_age_min": "3.69",
+    "temp_c": "23.4",
+    "raw": "{\"wind_avg\":2.6,\"wind_max\":4.2,\"wind_min\":null,\"wind_direction\":290,\"temperature\":23.4,\"mslp\":null,\"rh\":50.1,\"datetime\":\"2026-12-12 11:45:16 +04\",\"unixtime\":1797061516}"
   },
   "matched_samples": 504,
   "per_model": {
     "ecmwf_ifs": {
       "n": 168,
-      "bias": 2.2527647380788047,
-      "mae": 2.533708939233843,
-      "rmse": 3.137420142092731,
+      "bias": 2.167645690459757,
+      "mae": 2.541679333777862,
+      "rmse": 3.1249705429301917,
       "hits": 0,
       "misses": 0,
       "false_alarms": 9,
@@ -32,7 +32,7 @@
       "pod": null,
       "far": 1.0,
       "direction_error": 33.773532643139504,
-      "gust_bias": 3.4928571428571424
+      "gust_bias": 3.3904761904761904
     },
     "gfs_global": {
       "n": 168,
@@ -75,9 +75,9 @@
       "per_model": {
         "ecmwf_ifs": {
           "n": 156,
-          "bias": 0.08141025641025634,
-          "mae": 2.1467948717948717,
-          "rmse": 2.6576811755305094,
+          "bias": 0.044230769230769164,
+          "mae": 2.139102564102564,
+          "rmse": 2.635762430444669,
           "hits": 19,
           "misses": 5,
           "false_alarms": 14,
@@ -85,7 +85,7 @@
           "accuracy": 0.8782051282051282,
           "pod": 0.7916666666666666,
           "far": 0.42424242424242425,
-          "direction_error": 17.51748415846211,
+          "direction_error": 16.856566758475196,
           "gust_bias": null
         },
         "gfs_global": {
@@ -129,9 +129,9 @@
       "per_model": {
         "ecmwf_ifs": {
           "n": 168,
-          "bias": 2.2527647380788047,
-          "mae": 2.533708939233843,
-          "rmse": 3.137420142092731,
+          "bias": 2.167645690459757,
+          "mae": 2.541679333777862,
+          "rmse": 3.1249705429301917,
           "hits": 0,
           "misses": 0,
           "false_alarms": 9,
@@ -140,7 +140,7 @@
           "pod": null,
           "far": 1.0,
           "direction_error": 33.773532643139504,
-          "gust_bias": 3.4928571428571424
+          "gust_bias": 3.3904761904761904
         },
         "gfs_global": {
           "n": 168,
