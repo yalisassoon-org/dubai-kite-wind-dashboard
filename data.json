@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-13 07:12 GST",
+  "last_updated": "2026-12-13 07:49 GST",
   "latest_obs": {
-    "obs_time_utc": "2026-12-13T03:10:00Z",
-    "fetched_at_utc": "2026-12-13T03:12:19Z",
+    "obs_time_utc": "2026-12-13T03:45:30Z",
+    "fetched_at_utc": "2026-12-13T03:48:39Z",
     "source": "windguru",
     "station": "4065",
-    "wind_avg_kn": "2.7",
-    "wind_gust_kn": "4",
-    "wind_dir_deg": "87",
-    "wind_avg_orig": "2.7",
-    "wind_gust_orig": "4",
+    "wind_avg_kn": "2.5",
+    "wind_gust_kn": "3.8",
+    "wind_dir_deg": "110",
+    "wind_avg_orig": "2.5",
+    "wind_gust_orig": "3.8",
     "orig_unit": "kn",
     "sensor_height_m": "20",
     "status": "ok",
-    "obs_age_min": "",
-    "temp_c": "16.8",
-    "raw": "{\"backfill\":true,\"avg_minutes\":5,\"rh\":73.9,\"gustiness\":48}"
+    "obs_age_min": "3.17",
+    "temp_c": "17.5",
+    "raw": "{\"wind_avg\":2.5,\"wind_max\":3.8,\"wind_min\":null,\"wind_direction\":110,\"temperature\":17.5,\"mslp\":null,\"rh\":73,\"datetime\":\"2026-12-13 07:45:30 +04\",\"unixtime\":1797133530}"
   },
   "matched_samples": 504,
   "per_model": {
@@ -36,9 +36,9 @@
     },
     "gfs_global": {
       "n": 168,
-      "bias": 4.162723555774161,
-      "mae": 4.28795495293153,
-      "rmse": 5.324029791538405,
+      "bias": 4.168080698631304,
+      "mae": 4.293312095788672,
+      "rmse": 5.325356031458034,
       "hits": 0,
       "misses": 0,
       "false_alarms": 55,
@@ -47,13 +47,13 @@
       "pod": null,
       "far": 1.0,
       "direction_error": 33.391615691244624,
-      "gust_bias": 1.0702380952380952
+      "gust_bias": 1.0916666666666668
     },
     "icon_global": {
       "n": 168,
-      "bias": 2.05974736529797,
-      "mae": 2.534695718927948,
-      "rmse": 3.2342278337587462,
+      "bias": 2.054985460536065,
+      "mae": 2.5299338141660437,
+      "rmse": 3.2335215618123465,
       "hits": 0,
       "misses": 0,
       "false_alarms": 15,
@@ -62,7 +62,7 @@
       "pod": null,
       "far": 1.0,
       "direction_error": 32.15986975922053,
-      "gust_bias": 1.394642857142857
+      "gust_bias": 1.3869047619047616
     }
   },
   "areas": {
@@ -90,9 +90,9 @@
         },
         "gfs_global": {
           "n": 163,
-          "bias": 1.3650306748466257,
-          "mae": 2.44601226993865,
-          "rmse": 3.098020345535144,
+          "bias": 1.383435582822086,
+          "mae": 2.42760736196319,
+          "rmse": 3.0908235446316055,
           "hits": 24,
           "misses": 0,
           "false_alarms": 31,
@@ -105,9 +105,9 @@
         },
         "icon_global": {
           "n": 163,
-          "bias": -0.2337423312883435,
-          "mae": 2.423926380368098,
-          "rmse": 2.9649589533570317,
+          "bias": -0.2386503067484662,
+          "mae": 2.4263803680981595,
+          "rmse": 2.9653934447571353,
           "hits": 15,
           "misses": 9,
           "false_alarms": 22,
@@ -144,9 +144,9 @@
         },
         "gfs_global": {
           "n": 168,
-          "bias": 4.162723555774161,
-          "mae": 4.28795495293153,
-          "rmse": 5.324029791538405,
+          "bias": 4.168080698631304,
+          "mae": 4.293312095788672,
+          "rmse": 5.325356031458034,
           "hits": 0,
           "misses": 0,
           "false_alarms": 55,
@@ -155,13 +155,13 @@
           "pod": null,
           "far": 1.0,
           "direction_error": 33.391615691244624,
-          "gust_bias": 1.0702380952380952
+          "gust_bias": 1.0916666666666668
         },
         "icon_global": {
           "n": 168,
-          "bias": 2.05974736529797,
-          "mae": 2.534695718927948,
-          "rmse": 3.2342278337587462,
+          "bias": 2.054985460536065,
+          "mae": 2.5299338141660437,
+          "rmse": 3.2335215618123465,
           "hits": 0,
           "misses": 0,
           "false_alarms": 15,
@@ -170,7 +170,7 @@
           "pod": null,
           "far": 1.0,
           "direction_error": 32.15986975922053,
-          "gust_bias": 1.394642857142857
+          "gust_bias": 1.3869047619047616
         }
       }
     }
