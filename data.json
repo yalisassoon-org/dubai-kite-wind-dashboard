@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-26 19:18 GST",
+  "last_updated": "2026-12-26 19:19 GST",
   "latest_obs": {
     "obs_time_utc": "2026-12-26T15:15:18Z",
-    "fetched_at_utc": "2026-12-26T15:17:55Z",
+    "fetched_at_utc": "2026-12-26T15:19:08Z",
     "source": "windguru",
     "station": "4065",
     "wind_avg_kn": "7",
@@ -13,7 +13,7 @@
     "orig_unit": "kn",
     "sensor_height_m": "20",
     "status": "ok",
-    "obs_age_min": "2.62",
+    "obs_age_min": "3.84",
     "temp_c": "20.6",
     "raw": "{\"wind_avg\":7,\"wind_max\":9.3,\"wind_min\":null,\"wind_direction\":0,\"temperature\":20.6,\"mslp\":null,\"rh\":39.4,\"datetime\":\"2026-12-26 19:15:18 +04\",\"unixtime\":1798298118}"
   },
